@@ -1,0 +1,9 @@
+cc_library_headers {
+    name: "softdec_include",
+    export_include_dirs: [
+        "",
+        "libavcodec",
+        "libavutil",
+    ],
+    vendor: true,
+}
